@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>محمد عثمان خليفة | مسوق محترف – سيارات، عقارات، إلكترونيات، سفر وسياحة</title>
+<meta name="description" content="مسوق معتمد لجميع السلع والخدمات: سيارات، عقارات، إلكترونيات، أجهزة كهربائية، سفر وسياحة، ملابس وعطور، بناء ومقاولات.">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config={theme:{extend:{fontFamily:{cairo:['Cairo','sans-serif']},colors:{navy:{DEFAULT:'#0B1F3A',deep:'#07142B',soft:'#12305A'},gold:{DEFAULT:'#C9A24B',light:'#EBD18A',dark:'#A8832F'},sand:'#FBF7EE'}}}}
+</script>
+<style>
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:'Cairo',sans-serif;color:#0B1F3A;background:#FBF7EE}
+.gold-text{background:linear-gradient(135deg,#EBD18A,#C9A24B 60%,#A8832F);-webkit-background-clip:text;background-clip:text;color:transparent}
+.btn-gold{background:linear-gradient(135deg,#EBD18A,#C9A24B);color:#07142B;font-weight:700;transition:transform .2s,box-shadow .2s}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(201,162,75,.4)}
+.hero{background:radial-gradient(1200px 500px at 85% 0%,#12305A 0%,transparent 60%),linear-gradient(160deg,#07142B,#0B1F3A 70%)}
+.corner{position:absolute;width:140px;height:140px;border-top:2px solid #C9A24B;border-right:2px solid #C9A24B;opacity:.7;pointer-events:none}
+.corner.bl{bottom:0;left:0;top:auto;right:auto;border:none;border-bottom:2px solid #C9A24B;border-left:2px solid #C9A24B}
+.corner.tr{top:0;right:0}
+.card{background:#fff;border:1px solid #EFE6D0;border-radius:18px;overflow:hidden;box-shadow:0 6px 24px rgba(11,31,58,.06);transition:transform .25s}
+.card:hover{transform:translateY(-4px)}
+.cover{height:170px;background:linear-gradient(150deg,#12305A,#07142B);position:relative;display:flex;align-items:center;justify-content:center}
+.cover::after{content:"";position:absolute;inset:10px;border:1px solid rgba(201,162,75,.45);border-radius:12px}
+.cover span.ic{font-size:64px;filter:drop-shadow(0 4px 10px rgba(0,0,0,.4))}
+.tag{position:absolute;top:14px;right:14px;z-index:2;background:#C9A24B;color:#07142B;font-weight:700;font-size:12px;padding:3px 12px;border-radius:99px}
+input,select{width:100%;border:1px solid #D9CFB5;border-radius:12px;padding:12px 14px;background:#fff;font-family:inherit;outline:none}
+input:focus,select:focus{border-color:#C9A24B;box-shadow:0 0 0 3px rgba(201,162,75,.25)}
+.reveal{animation:rise .8s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+a:focus-visible,button:focus-visible{outline:3px solid #C9A24B;outline-offset:3px}
+</style>
+</head>
+<body>
+
+<!-- الهيدر -->
+<header class="sticky top-0 z-50 bg-navy-deep/95 backdrop-blur border-b border-gold/30">
+  <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between gap-4">
+    <a href="#home" class="flex items-center gap-2 shrink-0">
+      <img src="logo.png" alt="شعار محمد عثمان خليفة" class="h-10 w-10 rounded-full object-cover border border-gold">
+      <span class="text-white font-bold leading-tight text-sm sm:text-base">محمد عثمان خليفة<small class="block text-gold-light text-[11px] font-normal">مسوق محترف</small></span>
+    </a>
+    <nav class="hidden md:flex items-center gap-6 text-sm text-white/85">
+      <a class="hover:text-gold-light" href="#home">الرئيسية</a>
+      <a class="hover:text-gold-light" href="#packages">الباقات</a>
+      <a class="hover:text-gold-light" href="#why">لماذا نحن</a>
+      <a class="hover:text-gold-light" href="#reviews">آراء العملاء</a>
+      <a class="hover:text-gold-light" href="#contact">تواصل معنا</a>
+    </nav>
+    <a href="#booking" class="btn-gold rounded-full px-5 py-2 text-sm">احجز رحلتك</a>
+  </div>
+</header>
+
+<!-- البانر -->
+<section id="home" class="hero relative overflow-hidden text-white">
+  <span class="corner tr"></span><span class="corner bl"></span>
+  <div class="max-w-6xl mx-auto px-4 py-20 md:py-28 grid md:grid-cols-2 gap-10 items-center relative">
+    <div class="reveal">
+      <span class="inline-block border border-gold/60 text-gold-light rounded-full px-4 py-1 text-sm mb-5">مسوق معتمد لجميع السلع والخدمات</span>
+      <h1 class="text-4xl md:text-6xl font-black leading-tight">كل ما تبحث عنه<br><span class="gold-text">في مكان واحد</span> وبثقة</h1>
+      <p class="mt-5 text-white/80 text-lg max-w-lg">سيارات، عقارات، إلكترونيات، أجهزة كهربائية، سفر وسياحة، ملابس وعطور، وبناء ومقاولات. خبرة ومصداقية في التسويق لتحقيق أهدافك.</p>
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a href="#packages" class="btn-gold rounded-xl px-7 py-3">استعرض العروض</a>
+        <a href="tel:0128003457" class="rounded-xl px-7 py-3 border border-white/40 hover:bg-white/10 transition">تواصل معنا الآن</a>
+      </div>
+      <p class="mt-6 text-sm text-white/70">رد سريع على واتساب · تواصل مباشر · مصداقية في التعامل</p>
+    </div>
+    <div class="flex justify-center reveal" style="animation-delay:.15s">
+      <div class="relative">
+        <div class="absolute -inset-3 rounded-full border-2 border-gold/60"></div>
+        <img src="owner.jpg" alt="محمد عثمان خليفة" class="relative w-64 h-64 md:w-80 md:h-80 rounded-full object-cover border-4 border-gold bg-navy-soft">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- الباقات -->
+<section id="packages" class="py-16 bg-sand">
+  <div class="max-w-6xl mx-auto px-4">
+    <div class="text-center mb-10">
+      <h2 class="text-3xl md:text-4xl font-black">أشهر الباقات والخدمات</h2>
+      <p class="text-navy/60 mt-2">مجالات تسويقية متكاملة نختارها لك بعناية</p>
+    </div>
+    <div id="cards" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+    <p class="text-center text-navy/60 mt-8 mb-4">ونسوّق أيضاً في:</p>
+    <div id="extra" class="flex flex-wrap justify-center gap-3"></div>
+  </div>
+</section>
+
+<!-- لماذا -->
+<section id="why" class="py-16 bg-white">
+  <div class="max-w-6xl mx-auto px-4">
+    <div class="text-center mb-10">
+      <h2 class="text-3xl md:text-4xl font-black">لماذا تتعامل معنا؟</h2>
+      <p class="text-navy/60 mt-2">نضمن لك الراحة والتميز في كل خطوة</p>
+    </div>
+    <div class="grid sm:grid-cols-2 gap-5">
+      <div class="flex gap-4 items-start p-6 rounded-2xl border border-[#EFE6D0] bg-sand"><span class="text-4xl">🛡️</span><div><h3 class="font-bold text-lg">خبرة ومصداقية</h3><p class="text-navy/70 text-sm mt-1">تعامل شفاف وواضح، ومعلومات دقيقة عن كل سلعة وخدمة قبل اتخاذ قرارك.</p></div></div>
+      <div class="flex gap-4 items-start p-6 rounded-2xl border border-[#EFE6D0] bg-sand"><span class="text-4xl">🧩</span><div><h3 class="font-bold text-lg">مجالات متنوعة</h3><p class="text-navy/70 text-sm mt-1">من السيارات والعقارات إلى الإلكترونيات والسفر والمقاولات، كل شيء عبر جهة واحدة.</p></div></div>
+      <div class="flex gap-4 items-start p-6 rounded-2xl border border-[#EFE6D0] bg-sand"><span class="text-4xl">💰</span><div><h3 class="font-bold text-lg">أفضل الأسعار</h3><p class="text-navy/70 text-sm mt-1">عروض مناسبة لميزانيتك مع مفاوضة على أفضل سعر متاح في السوق.</p></div></div>
+      <div class="flex gap-4 items-start p-6 rounded-2xl border border-[#EFE6D0] bg-sand"><span class="text-4xl">📞</span><div><h3 class="font-bold text-lg">تواصل مباشر</h3><p class="text-navy/70 text-sm mt-1">اتصال مباشر أو رسالة على واتساب، وتجد من يردّ عليك ويتابع طلبك.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- شريط الأرقام -->
+<section class="bg-navy-deep text-white py-14 relative overflow-hidden">
+  <span class="corner tr"></span><span class="corner bl"></span>
+  <div class="max-w-5xl mx-auto px-4 grid grid-cols-3 gap-4 text-center relative">
+    <div><div class="text-4xl md:text-6xl font-black gold-text">7</div><p class="text-white/75 mt-1 text-sm md:text-base">مجالات تسويقية</p></div>
+    <div><div class="text-4xl md:text-6xl font-black gold-text">100%</div><p class="text-white/75 mt-1 text-sm md:text-base">مصداقية في التعامل</p></div>
+    <div><div class="text-4xl md:text-6xl font-black gold-text">24/7</div><p class="text-white/75 mt-1 text-sm md:text-base">استقبال الطلبات</p></div>
+  </div>
+</section>
+
+<!-- الآراء -->
+<section id="reviews" class="py-16 bg-sand">
+  <div class="max-w-6xl mx-auto px-4">
+    <div class="text-center mb-10">
+      <h2 class="text-3xl md:text-4xl font-black">آراء عملائنا</h2>
+      <p class="text-navy/60 mt-2">شهادات من تعاملوا معنا</p>
+    </div>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="card p-6 text-center"><div class="w-14 h-14 mx-auto rounded-full bg-navy text-gold-light grid place-items-center font-bold text-xl">أ</div><div class="text-gold my-2">★★★★★</div><h3 class="font-bold">أحمد المصري</h3><p class="text-sm text-navy/70 mt-2">تعامل راقٍ وصادق، ساعدني في اختيار سيارة مناسبة بسعر ممتاز.</p></div>
+      <div class="card p-6 text-center"><div class="w-14 h-14 mx-auto rounded-full bg-navy text-gold-light grid place-items-center font-bold text-xl">س</div><div class="text-gold my-2">★★★★★</div><h3 class="font-bold">سارة عبدالله</h3><p class="text-sm text-navy/70 mt-2">رتّب لي كل تفاصيل الرحلة وكانت التجربة ممتازة من البداية للنهاية.</p></div>
+      <div class="card p-6 text-center"><div class="w-14 h-14 mx-auto rounded-full bg-navy text-gold-light grid place-items-center font-bold text-xl">خ</div><div class="text-gold my-2">★★★★★</div><h3 class="font-bold">خالد العتيبي</h3><p class="text-sm text-navy/70 mt-2">سرعة في الرد ومتابعة دائمة، أنصح بالتعامل معه في العقارات والأجهزة.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- نموذج الحجز -->
+<section id="booking" class="py-16 bg-white">
+  <div class="max-w-xl mx-auto px-4">
+    <div class="rounded-3xl p-8 border border-[#EFE6D0] bg-sand shadow-[0_10px_40px_rgba(11,31,58,.08)]">
+      <h2 class="text-2xl md:text-3xl font-black text-center">احجز رحلتك القادمة الآن</h2>
+      <p class="text-navy/60 text-center mt-2 mb-6 text-sm">اترك بياناتك وسيتواصل معك فوراً عبر واتساب</p>
+      <form id="form" class="space-y-4">
+        <div><label class="block text-sm font-semibold mb-1" for="name">الاسم الكامل</label><input id="name" required placeholder="أدخل اسمك الكامل"></div>
+        <div><label class="block text-sm font-semibold mb-1" for="phone">رقم الهاتف</label><input id="phone" type="tel" inputmode="tel" dir="ltr" style="text-align:right" required placeholder="09XXXXXXXX"></div>
+        <div><label class="block text-sm font-semibold mb-1" for="dest">الخدمة / الباقة المطلوبة</label><select id="dest" required></select></div>
+        <div><label class="block text-sm font-semibold mb-1" for="pax">عدد الأشخاص / الكمية</label>
+          <select id="pax"><option>شخص واحد</option><option>شخصان</option><option>3 – 5 أشخاص</option><option>عائلة / مجموعة</option><option>غير محدد</option></select></div>
+        <button class="btn-gold w-full rounded-xl py-3 text-lg" type="submit">إرسال الطلب عبر واتساب</button>
+        <p class="text-xs text-center text-navy/55">🔒 بياناتك آمنة ولن تُستخدم إلا للتواصل معك</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- الفوتر -->
+<footer id="contact" class="bg-navy-deep text-white pt-12 pb-6 relative overflow-hidden">
+  <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-3 gap-10">
+    <div>
+      <div class="flex items-center gap-3 mb-3"><img src="logo.png" alt="شعار محمد عثمان خليفة" class="h-12 w-12 rounded-full object-cover border border-gold"><div><div class="font-bold">محمد عثمان خليفة</div><div class="text-gold-light text-sm">مسوق محترف</div></div></div>
+      <p class="text-white/70 text-sm leading-7">مسوق معتمد لجميع السلع والخدمات. خبرة ومصداقية في التسويق، تواصل معنا لتحقيق أهدافك.</p>
+    </div>
+    <div>
+      <h3 class="font-bold text-gold-light mb-3">روابط سريعة</h3>
+      <ul class="space-y-2 text-sm text-white/75">
+        <li><a class="hover:text-gold-light" href="#home">الرئيسية</a></li>
+        <li><a class="hover:text-gold-light" href="#packages">الباقات</a></li>
+        <li><a class="hover:text-gold-light" href="#why">لماذا نحن</a></li>
+        <li><a class="hover:text-gold-light" href="#booking">احجز الآن</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3 class="font-bold text-gold-light mb-3">تواصل معنا</h3>
+      <ul class="space-y-2 text-sm text-white/80">
+        <li>📱 واتساب: <a dir="ltr" class="hover:text-gold-light" href="https://wa.me/249912833249" target="_blank" rel="noopener">0912833249</a></li>
+        <li>📞 مكالمات: <a dir="ltr" class="hover:text-gold-light" href="tel:0128003457">0128003457</a></li>
+        <li>✉️ <a dir="ltr" class="hover:text-gold-light" href="mailto:mosman198460@gmail.com">mosman198460@gmail.com</a></li>
+      </ul>
+    </div>
+  </div>
+  <p class="text-center text-xs text-white/50 mt-10 border-t border-white/10 pt-5">© 2026 محمد عثمان خليفة – مسوق محترف. جميع الحقوق محفوظة</p>
+</footer>
+
+<script>
+const WA = "249912833249"; // رمز الدولة + الرقم بدون صفر (غيّره إن لزم)
+const main = [
+  {n:"سيارات", i:"🚗", t:"سيارات جديدة ومستعملة", d:"بيع وشراء بأفضل الأسعار"},
+  {n:"عقارات", i:"🏢", t:"شقق، أراضٍ ومحلات", d:"بيع، شراء وإيجار"},
+  {n:"إلكترونيات وأجهزة كهربائية", i:"📱", t:"هواتف وأجهزة منزلية", d:"ماركات أصلية مضمونة"},
+  {n:"خدمات سفر وسياحة", i:"✈️", t:"تذاكر، فنادق وبرامج", d:"رحلات مرتبة بالكامل"}
+];
+const extra = [{n:"ملابس وأحذية وعطور",i:"👔"},{n:"بناء ومقاولات",i:"🏗️"}];
+const msg = n => `السلام عليكم، أرغب في الاستفسار والحجز: ${n}`;
+
+const cards = document.getElementById('cards'), ex = document.getElementById('extra'), dest = document.getElementById('dest');
+dest.innerHTML = '<option value="" disabled selected>اختر الخدمة المطلوبة</option>';
+[...main, ...extra].forEach(p => dest.insertAdjacentHTML('beforeend', `<option>${p.n}</option>`));
+
+main.forEach(p => cards.insertAdjacentHTML('beforeend', `
+  <article class="card">
+    <div class="cover"><span class="tag">${p.n.split(' ')[0]}</span><span class="ic">${p.i}</span></div>
+    <div class="p-5">
+      <h3 class="font-bold text-lg">${p.t}</h3>
+      <p class="text-sm text-navy/65 mt-1">${p.d}</p>
+      <div class="flex items-center justify-between mt-4 text-sm"><span class="text-navy/55">السعر</span><span class="font-bold text-gold-dark">حسب الطلب</span></div>
+      <div class="flex gap-2 mt-4">
+        <button class="btn-gold rounded-lg px-5 py-2 flex-1" data-book="${p.n}">احجز الآن</button>
+        <a class="rounded-lg px-3 py-2 border border-gold text-gold-dark grid place-items-center hover:bg-gold/10" aria-label="واتساب" target="_blank" rel="noopener" href="https://wa.me/${WA}?text=${encodeURIComponent(msg(p.n))}">💬</a>
+      </div>
+    </div>
+  </article>`));
+
+extra.forEach(p => ex.insertAdjacentHTML('beforeend', `
+  <button class="rounded-full bg-navy text-white px-5 py-2 border border-gold/60 hover:bg-navy-soft" data-book="${p.n}">${p.i} ${p.n}</button>`));
+
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-book]'); if (!b) return;
+  dest.value = b.dataset.book;
+  document.getElementById('booking').scrollIntoView({behavior:'smooth'});
+  setTimeout(() => document.getElementById('name').focus({preventScroll:true}), 600);
+});
+
+document.getElementById('form').addEventListener('submit', e => {
+  e.preventDefault();
+  const text = `السلام عليكم، أرغب في الحجز:\nالاسم: ${name.value}\nالهاتف: ${phone.value}\nالخدمة: ${dest.value}\nالعدد: ${pax.value}`;
+  window.open(`https://wa.me/${WA}?text=${encodeURIComponent(text)}`, '_blank');
+});
+</script>
+</body>
+</html>
